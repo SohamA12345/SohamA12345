@@ -2,6 +2,8 @@
 
 Electrical & Electronic Engineering and Mathematical & Computer Sciences student at Adelaide University.
 
+🌐 **[View My Engineering Portfolio](https://sohama12345.github.io/)**
+
 I'm interested in digital hardware design, FPGA development, embedded systems and electronics engineering.
 
 ### Technical Interests
