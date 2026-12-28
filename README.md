@@ -8,7 +8,7 @@ I'm interested in digital hardware design, FPGA development, embedded systems an
 - **Digital Design:** Verilog, SystemVerilog, FPGA development, RTL design
 - **Embedded Systems:** C/C++, microcontrollers, ESP32, STM32
 - **Electronics:** PCB design, Altium Designer, circuit design and hardware debugging
-- **Tools:** AMD Vivado, Vitis, Git, Linux
+- **Tools:** AMD Vivado, Vitis, Altium, C/C++, Git, Linux
 
 ### Featured Projects
 *Currently preparing documentation for several FPGA and electronics projects. More coming soon!*
