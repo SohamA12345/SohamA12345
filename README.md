@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Soham 👋
 
-<!--
-**SohamA12345/SohamA12345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical & Electronic Engineering and Mathematical & Computer Sciences student at Adelaide University.
 
-Here are some ideas to get you started:
+I'm interested in digital hardware design, FPGA development, embedded systems and electronics engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Interests
+- **Digital Design:** Verilog, SystemVerilog, FPGA development, RTL design
+- **Embedded Systems:** C/C++, microcontrollers, ESP32, STM32
+- **Electronics:** PCB design, Altium Designer, circuit design and hardware debugging
+- **Tools:** AMD Vivado, Vitis, Git, Linux
+
+### Featured Projects
+*Currently preparing documentation for several FPGA and electronics projects. More coming soon!*
+
+### Connect
+- GitHub: https://github.com/SohamA12345
+- LinkedIn: www.linkedin.com/in/soham-aich-60a7a740b
+- Email: sohamaich12345@gmail.com
